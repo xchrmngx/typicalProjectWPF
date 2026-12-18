@@ -1,0 +1,25 @@
+﻿<Window x:Class="TypicalProject.RegisterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TypicalProject"
+        mc:Ignorable="d"
+        Title="RegisterWindow" Height="450" Width="800">
+    <Grid>
+        <Label Content="Регистрация" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,0,250" FontSize="24"/>
+        <Label Content="Фамилия" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="135,140,0,0" FontSize="20"/>
+        <TextBox PreviewKeyDown="second_name_PreviewKeyDown" x:Name="second_name" VerticalAlignment="Top" HorizontalAlignment="Left" Width="130" Height="30" Margin="245,145,0,0" FontSize="18"/>
+        <Label Content="Имя" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="157,0,0,0" FontSize="20"/>
+        <TextBox PreviewKeyDown="first_name_PreviewKeyDown" x:Name="first_name" VerticalAlignment="Center" HorizontalAlignment="Left" Width="130" Height="30" Margin="245,0,0,0" FontSize="18"/>
+        <Label Content="Отчество" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="135,254,0,0" FontSize="20"/>
+        <TextBox PreviewKeyDown="last_name_PreviewKeyDown" x:Name="last_name" VerticalAlignment="Top" HorizontalAlignment="Left" Width="130" Height="30" Margin="245,259,0,0" FontSize="18"/>
+        <Label Content="Логин" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="410,140,0,0" FontSize="20"/>
+        <TextBox x:Name="login" VerticalAlignment="Top" HorizontalAlignment="Left" Width="130" Height="30" Margin="513,145,0,0" FontSize="18"/>
+        <Label Content="Пароль" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="410,197,0,0" FontSize="20"/>
+        <TextBox x:Name="password" VerticalAlignment="Center" HorizontalAlignment="Left" Width="130" Height="30" Margin="513,0,0,0" FontSize="18"/>
+        <Label Content="Повтор &#xD;&#xA;пароля" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="410,244,0,0" FontSize="20"/>
+        <TextBox x:Name="passwordconfirm" VerticalAlignment="Top" HorizontalAlignment="Left" Width="130" Height="30" Margin="513,259,0,0" FontSize="18"/>
+        <Button Click="RegisterButton_Click" Content="Регистрация" VerticalAlignment="Top" HorizontalAlignment="Left" Width="150" Height="40" Margin="313,334,0,0" FontSize="16"/>
+    </Grid>
+</Window>

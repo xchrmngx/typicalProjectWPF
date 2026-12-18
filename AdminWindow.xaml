@@ -1,0 +1,28 @@
+﻿<Window x:Class="TypicalProject.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TypicalProject"
+        mc:Ignorable="d"
+        Title="AdminWindow" Height="450" Width="800">
+    <Grid>
+        <Label x:Name="Welcome_label" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,0,200" FontSize="16"/>
+        <Button Content="Выйти" Click="ExitButton_Click" VerticalAlignment="Center" HorizontalAlignment="Left" Width="100" Height="30" Margin="35,350,0,0"/>
+        <DataGrid CanUserAddRows="False" CanUserDeleteRows="False" IsReadOnly="True" AutoGenerateColumns="False" x:Name="datagrid" HorizontalAlignment="Center" VerticalAlignment="Center" Width="750" Height="300" Margin="0,0,0,100">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="id" Binding="{Binding Path=id}" Width="50"/>
+                <DataGridTextColumn Header="login" Binding="{Binding Path=login}" Width="100"/>
+                <DataGridTextColumn Header="first name" Binding="{Binding Path=first_name}" Width="100"/>
+                <DataGridTextColumn Header="second name" Binding="{Binding Path=second_name}" Width="100"/>
+                <DataGridTextColumn Header="last name" Binding="{Binding Path=last_name}" Width="100"/>
+                <DataGridTextColumn Header="type" Binding="{Binding Path=user_type.type}" Width="100"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Click="ChangeButton_Click" VerticalAlignment="Center" HorizontalAlignment="Center" Height="40" Width="150" Margin="0,270,450,0">
+            <TextBlock Text="Перейти &#x0a;в режим изменений" TextAlignment="Center"/>
+        </Button>
+        <Button Content="Удалить" Click="DeleteButton_Click" VerticalAlignment="Top" HorizontalAlignment="Center" Height="40" Width="150" Margin="0,332,0,0"/>
+        <Button Content="Сохранить" Click="SaveButton_Click" VerticalAlignment="Center" HorizontalAlignment="Center" Height="40" Width="150" Margin="450,270,0,0"/>
+    </Grid>
+</Window>
